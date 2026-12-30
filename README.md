@@ -1,2 +1,2 @@
 # code-review-practice
-Repository for practising Git, GitHub Pull Requests and Code Reviews
+A hands-on repository for practising Git and GitHub workflows, including branching, commits, Pull Requests, code reviews, and collaborative development.
